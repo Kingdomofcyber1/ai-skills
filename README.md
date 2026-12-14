@@ -14,3 +14,11 @@ Source checklists are published in [Kings-shop/projects/ai-skills](https://githu
 ## Safety
 
 Use these skills with public or synthetic data only. Never paste secrets, credentials, customer data, or private business data into prompts or repositories.
+
+## Roadmap
+
+- [ ] Study-tutor prompt templates (Arabic/English, verify answers)
+- [ ] NotebookLM/AI Studio workflow notes using generic topics only
+- [ ] Link-check and privacy-check checklists
+
+Beginner project, built with AI assistance. Generic topics and original summaries only.
