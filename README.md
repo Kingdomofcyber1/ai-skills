@@ -1,2 +1,16 @@
 # ai-skills
-Safe AI agent skills and checklists: repo safety, GitHub Pages, README writing, and data-cleaning prompts.
+
+Safe AI agent skills and checklists by [Ali Zahran](https://github.com/Kingdomofcyber1): repo safety, GitHub Pages, README writing, and data-cleaning prompts.
+
+## Skills
+
+Source checklists are published in [Kings-shop/projects/ai-skills](https://github.com/Kingdomofcyber1/Kings-shop/tree/main/projects/ai-skills):
+
+- `repo_safety.md` — repository safety checklist
+- `github_pages.md` — GitHub Pages publishing checklist
+- `readme_writer.md` — README writing guidance
+- `data_cleaning_prompt.md` — data-cleaning prompt template
+
+## Safety
+
+Use these skills with public or synthetic data only. Never paste secrets, credentials, customer data, or private business data into prompts or repositories.
