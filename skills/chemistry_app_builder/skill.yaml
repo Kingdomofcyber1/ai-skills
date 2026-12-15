@@ -1,0 +1,5 @@
+name: "chemistry_app_builder"
+title: "Chemistry App Builder"
+description: "Build and improve small honest chemistry web apps for students, with calculators, lab organizers, verification, and GitHub-ready documentation."
+category: "Work and knowledge"
+include_in_prompt: true
