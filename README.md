@@ -32,6 +32,15 @@ Reusable AI agent skills and checklists by [Ali Zahran](https://github.com/Kingd
 - [`vork-3d-vfx-agent-engine`](vork-3d-vfx-agent-engine/) — 3D/VFX agent workflow
 - [`phone-harness-agent-control`](phone-harness-agent-control/) — phone harness agent control notes
 
+## How to use a skill
+
+1. Pick a skill above and open its folder — each one is a short, self-contained guide/checklist.
+2. Give it to your AI assistant as context, or follow it yourself step by step.
+3. Verify the output: these are student guides, so check facts against your textbook/teacher.
+4. Found a mistake or a missing skill? Open an Issue — feedback and stars help me know what to document next.
+
+**Start here:** [`analytical-chemistry-qc-basics-student`](analytical-chemistry-qc-basics-student/) · [`batch-coordinator-communication-student`](batch-coordinator-communication-student/) · [`english-vocabulary-builder`](english-vocabulary-builder/)
+
 ## Safety
 
 Use these skills with public or synthetic data only. Never paste secrets, credentials, customer data, or private business data into prompts or repositories.
