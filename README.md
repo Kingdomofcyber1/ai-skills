@@ -1,15 +1,36 @@
 # ai-skills
 
-Safe AI agent skills and checklists by [Ali Zahran](https://github.com/Kingdomofcyber1): repo safety, GitHub Pages, README writing, and data-cleaning prompts.
+Reusable AI agent skills and checklists by [Ali Zahran](https://github.com/Kingdomofcyber1) — a third-year Special Chemistry student at Capital University (Egypt), batch coordinator, and beginner programmer building with AI assistance. Honest level: these are student guides and learning workflows, not expert claims.
 
-## Skills
+## Chemistry & study skills
 
-Source checklists are published in [Kings-shop/projects/ai-skills](https://github.com/Kingdomofcyber1/Kings-shop/tree/main/projects/ai-skills):
+- [`analytical-chemistry-qc-basics-student`](analytical-chemistry-qc-basics-student/) — analytical chemistry & QC basics for students
+- [`chemistry-study-planner`](chemistry-study-planner/) — plan chemistry study sessions
+- [`chemistry-finals-revision-planner`](chemistry-finals-revision-planner/) — finals revision planning
+- [`lab-safety-checklist-student`](lab-safety-checklist-student/) — lab safety checklist
+- [`skills/chemistry_app_builder`](skills/chemistry_app_builder/) — build small honest chemistry web apps
 
-- `repo_safety.md` — repository safety checklist
-- `github_pages.md` — GitHub Pages publishing checklist
-- `readme_writer.md` — README writing guidance
-- `data_cleaning_prompt.md` — data-cleaning prompt template
+## Student & career skills
+
+- [`batch-coordinator-communication-student`](batch-coordinator-communication-student/) — communicate clearly as a batch coordinator
+- [`honest-linkedin-profile-student`](honest-linkedin-profile-student/) — honest LinkedIn profile as a student
+- [`skills/github_profile_growth`](skills/github_profile_growth/) — grow a GitHub profile with real work
+- [`skills/linkedin_network_growth`](skills/linkedin_network_growth/) — respectful LinkedIn networking
+
+## English learning
+
+- [`english-vocabulary-builder`](english-vocabulary-builder/) — beginner (A1–A2) vocabulary building
+- [`english-speaking-practice-beginner`](english-speaking-practice-beginner/) — beginner speaking practice
+
+## Video & creative workflows
+
+- [`arabic-ai-video-studio-workflow`](arabic-ai-video-studio-workflow/) — Arabic AI video studio workflow
+- [`documentary-video-skill-workflow`](documentary-video-skill-workflow/) — documentary video workflow
+- [`line-art-animation`](line-art-animation/) — line-art animation
+- [`motion-video-production`](motion-video-production/) — motion video production
+- [`stickman-video-director`](stickman-video-director/) — directing stickman videos
+- [`vork-3d-vfx-agent-engine`](vork-3d-vfx-agent-engine/) — 3D/VFX agent workflow
+- [`phone-harness-agent-control`](phone-harness-agent-control/) — phone harness agent control notes
 
 ## Safety
 
@@ -18,7 +39,7 @@ Use these skills with public or synthetic data only. Never paste secrets, creden
 ## Roadmap
 
 - [ ] Study-tutor prompt templates (Arabic/English, verify answers)
-- [ ] NotebookLM/AI Studio workflow notes using generic topics only
 - [ ] Link-check and privacy-check checklists
+- [ ] More chemistry + software study tools
 
 Beginner project, built with AI assistance. Generic topics and original summaries only.
