@@ -31,6 +31,7 @@ Reusable AI agent skills and checklists by [Ali Zahran](https://github.com/Kingd
 - [`stickman-video-director`](stickman-video-director/) — directing stickman videos
 - [`vork-3d-vfx-agent-engine`](vork-3d-vfx-agent-engine/) — 3D/VFX agent workflow
 - [`phone-harness-agent-control`](phone-harness-agent-control/) — phone harness agent control notes
+- [`freevideo-local-video`](freevideo-local-video/) — beginner Arabic/English guide to FreeVideo local MiniMax H3 generation: RTX/Apple-silicon requirements, official install, SHA-256 safety, offline models, licensing, and honest not-tested status
 
 ## AI tools & agent workflows
 
