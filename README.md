@@ -32,6 +32,10 @@ Reusable AI agent skills and checklists by [Ali Zahran](https://github.com/Kingd
 - [`vork-3d-vfx-agent-engine`](vork-3d-vfx-agent-engine/) — 3D/VFX agent workflow
 - [`phone-harness-agent-control`](phone-harness-agent-control/) — phone harness agent control notes
 
+## AI tools & agent workflows
+
+- [`deepseek-harness`](deepseek-harness/) — beginner Arabic/English guide to DeepSeek Harness (dsh): plugin-based agent harness, developer-preview status, model-usage costs, and safety-first trial rules
+
 ## How to use a skill
 
 1. Pick a skill above and open its folder — each one is a short, self-contained guide/checklist.
