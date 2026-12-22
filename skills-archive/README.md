@@ -11,11 +11,11 @@ GitHub and Drive, updated automatically.
   commit, and copy status.
 - `automation/` — update checker (metadata only; never runs upstream
   scripts/binaries/telemetry).
-- `originals/` — exact upstream files with LICENSE/NOTICE, byte-identical,
-  hash-verified. **Pending Ali's explicit go-ahead**: the cloned upstream
-  content failed an execution-risk check on 2026-12-22, so nothing from it
-  was copied, moved, or run. Originals publish only after Ali approves
-  proceeding, then each file is hash-checked against upstream.
+- `originals/` — exact upstream text skill-definition files with
+  LICENSE/NOTICE, byte-identical and hash-verified (786 files), published
+  2026-12-22 after Ali's explicit approval despite the execution-risk
+  warning; nothing was executed. Scope and exclusions (binary assets,
+  demos, executable scripts) are documented in `originals/README.md`.
 
 ## Reference-only (never copied)
 OWASP CheatSheetSeries (CC-BY-SA-4.0), GoogleChrome/modern-web-guidance
