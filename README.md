@@ -37,6 +37,7 @@ Reusable AI agent skills and checklists by [Ali Zahran](https://github.com/Kingd
 
 - [`deepseek-harness`](deepseek-harness/) — beginner Arabic/English guide to DeepSeek Harness (dsh): plugin-based agent harness, developer-preview status, model-usage costs, and safety-first trial rules
 - [`free-app-stack`](free-app-stack/) — build a small web app on genuinely free tiers (Cloudflare Pages, Neon, Clerk, Resend, R2, Vercel Hobby personal-only): verified limits and honest traps
+- [`open-source-alternatives`](open-source-alternatives/) — 10 open-source/source-available alternatives (Supabase, NocoDB, Coolify, Twenty, Chatwoot, AFFiNE, n8n, Dify, Firecrawl, Steel): licenses, cloud free limits, self-host traps, honest not-installed status
 
 ## How to use a skill
 
