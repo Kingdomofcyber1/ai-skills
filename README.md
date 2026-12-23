@@ -10,6 +10,9 @@ Reusable AI agent skills and checklists by [Ali Zahran](https://github.com/Kingd
 - [`lab-safety-checklist-student`](lab-safety-checklist-student/) — lab safety checklist
 - [`skills/chemistry_app_builder`](skills/chemistry_app_builder/) — build small honest chemistry web apps
 
+- [`physical-organic-chemistry-study-checklist-student`](physical-organic-chemistry-study-checklist-student/) — physical organic chemistry revision checklist
+- [`cement-chemistry-study-checklist-student`](cement-chemistry-study-checklist-student/) — cement chemistry revision checklist
+
 ## Student & career skills
 
 - [`batch-coordinator-communication-student`](batch-coordinator-communication-student/) — communicate clearly as a batch coordinator
@@ -39,6 +42,11 @@ Reusable AI agent skills and checklists by [Ali Zahran](https://github.com/Kingd
 - [`free-app-stack`](free-app-stack/) — build a small web app on genuinely free tiers (Cloudflare Pages, Neon, Clerk, Resend, R2, Vercel Hobby personal-only): verified limits and honest traps
 - [`ai-web-stack`](ai-web-stack/) — Codera's 16-tool AI web stack (Antigravity, GitHub, Next.js, Supabase, Authenticator, FCM, R2, Cloudflare, Vercel, Railway, Resend, Paddle, Umami, Search Console, Sentry, OpenSEO): verified free limits, commercial traps (Vercel Hobby personal-only), honest not-installed status
 - [`open-source-alternatives`](open-source-alternatives/) — 10 open-source/source-available alternatives (Supabase, NocoDB, Coolify, Twenty, Chatwoot, AFFiNE, n8n, Dify, Firecrawl, Steel): licenses, cloud free limits, self-host traps, honest not-installed status
+
+
+## Forks I learn from
+
+- [Argus](https://github.com/Kingdomofcyber1/Argus) — fork of Ray-lea/Argus (AGPL-3.0), free Windows Task Manager rebuild; merged upstream 2026-12-23, Arabic/English README added by me. Learning copy, not my code.
 
 ## How to use a skill
 
