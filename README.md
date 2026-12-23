@@ -42,6 +42,7 @@ Reusable AI agent skills and checklists by [Ali Zahran](https://github.com/Kingd
 - [`free-app-stack`](free-app-stack/) — build a small web app on genuinely free tiers (Cloudflare Pages, Neon, Clerk, Resend, R2, Vercel Hobby personal-only): verified limits and honest traps
 - [`ai-web-stack`](ai-web-stack/) — Codera's 16-tool AI web stack (Antigravity, GitHub, Next.js, Supabase, Authenticator, FCM, R2, Cloudflare, Vercel, Railway, Resend, Paddle, Umami, Search Console, Sentry, OpenSEO): verified free limits, commercial traps (Vercel Hobby personal-only), honest not-installed status
 - [`open-source-alternatives`](open-source-alternatives/) — 10 open-source/source-available alternatives (Supabase, NocoDB, Coolify, Twenty, Chatwoot, AFFiNE, n8n, Dify, Firecrawl, Steel): licenses, cloud free limits, self-host traps, honest not-installed status
+- [`security-audit`](security-audit/) — defensive security audit of our own code, adapted from Cloudflare's security-audit-skill (MIT): workflows, honest model costs ($17–51 medium full audit), Kings Shop website/bot audit plan, not run yet
 
 
 ## Forks I learn from
