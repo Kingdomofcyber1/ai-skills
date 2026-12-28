@@ -6,7 +6,7 @@ Scope: the original, byte-identical **text skill-definition files**
 (`.md`, `.txt`, `.yaml`, `.yml`, `.json`, `.csv`) from each shortlisted
 skill's canonical directory at its pinned upstream commit, plus the
 upstream `LICENSE`/`NOTICE`/`THIRD_PARTY_NOTICES.md`. 786 files,
-13,643,859 bytes. Every file was verified against the upstream Git blob
+13,646,331 bytes. Every file was verified against the upstream Git blob
 SHA at download time; per-file SHA-256, source repo, pinned commit and
 license are in `SHA256SUMS.json`.
 
